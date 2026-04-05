@@ -1,4 +1,4 @@
-## Hi there 👋
+ which do you think came first.. the soul or the body ?
 
 <!--
 **raideal/raideal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<img width="795" height="416" alt="image" src="https://github.com/user-attachments/assets/5262702d-f285-4249-a3bb-90cd2e367100" />
